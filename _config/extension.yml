@@ -1,0 +1,10 @@
+---
+Name: hitsteps-silverstripe-analytics
+After: '#coreconfig'
+---
+SilverStripe\CMS\Controllers\ContentController:
+  extensions:
+    - Hitsteps\SilverstripeAnalytics\Extension\ContentControllerExtension
+SilverStripe\SiteConfig\SiteConfig:
+  extensions:
+    - Hitsteps\SilverstripeAnalytics\Extension\SiteConfigExtension
