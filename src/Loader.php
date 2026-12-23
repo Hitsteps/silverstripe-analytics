@@ -30,7 +30,12 @@ final class Loader
 
     public static function scriptTag(string $code): string
     {
-        return '<script src="https://edgecdnplus.com/code?code=' . $code . '" async></script>';
+        // data-cfasync="false" opts the tag out of Cloudflare Rocket Loader,
+        // which would otherwise defer the loader and lose visitors who leave
+        // early. It must render before src: Rocket Loader only honours the
+        // opt-out before src. The attribute has no effect without Rocket
+        // Loader, so it is safe on every site.
+        return '<script data-cfasync="false" src="https://edgecdnplus.com/code?code=' . $code . '" async></script>';
     }
 
     public static function supportsContentType(?string $contentType): bool
