@@ -2,6 +2,14 @@
 
 Add real-time visitor analytics and heatmaps to a Silverstripe CMS 6 site.
 
+![Hitsteps live visitors and visitor journey, example data](https://raw.githubusercontent.com/Hitsteps/silverstripe-analytics/main/docs/images/live-visitors.png)
+
+![Hitsteps click heatmap on a page, example data](https://raw.githubusercontent.com/Hitsteps/silverstripe-analytics/main/docs/images/click-heatmap.png)
+
+See each step for Silverstripe, including how to check your first visit, in the [Silverstripe install guide](https://www.hitsteps.com/plugin/?type=silverstripe).
+
+New to Hitsteps? [Create your account](https://www.hitsteps.com/register.php?utm_source=silverstripe&utm_medium=plugin&utm_campaign=silverstripe_plugin), add your website and copy its site code. Choose a plan and confirm a card to start your 7-day trial. Billing starts after the trial unless you cancel before it ends.
+
 ## Install
 
 Install the package with Composer, then run `vendor/bin/sake dev/build flush=1`.
